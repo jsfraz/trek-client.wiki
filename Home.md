@@ -6,7 +6,7 @@ Tutorial showing how to install Trek server.
 
 - GitHub account
 - [Vercel](https://vercel.com) account
-- DNS domain
+- DNS domain (optional)
 
 ## Create Vercel account and connect it with GitHub
 
